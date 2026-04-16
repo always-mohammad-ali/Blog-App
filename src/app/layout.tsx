@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
-import { Navbar } from "@/components/layout/Navbar";
+
 import { ThemeProvider } from "@/providers/ThemeProvider";
 
 const inter = Inter({subsets:['latin'],variable:'--font-sans'});
@@ -38,7 +38,6 @@ export default function RootLayout({
             enableSystem
             disableTransitionOnChange
           >
-           <Navbar></Navbar>
            {children}
           </ThemeProvider>
 
